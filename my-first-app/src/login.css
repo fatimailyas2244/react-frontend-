@@ -1,0 +1,23 @@
+.logo-container {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.logo-container:hover {
+  transform: scale(1.05);
+}
+
+.logo-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.logo-circle {
+  fill: var(--logo-color, #4F46E5);
+}
+
+.logo-text {
+  font-size: 30px;
+  font-family: 'Arial', sans-serif;
+  fill: white;
+}

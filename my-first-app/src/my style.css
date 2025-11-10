@@ -1,0 +1,41 @@
+/* body {
+    background-color: aquamarine;
+    margin-top: 0cqb;
+    padding-right: 20px;
+    background-image:url(../public/images.jpg) ;
+    background-size: cover;
+} */
+
+.aboutus-container{
+    background-color: blue;
+    padding: 30px;
+    margin: 50px;
+    border-radius: 20px;
+    border: 10px;
+    color: bisque;
+    max-width: 500px;
+}
+.about-heading{
+    text-align: center;
+    color: aqua;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+.about-paragraph {
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.about-button {
+    background-color: antiquewhite;
+    color: black;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 15px;
+
+}
+.about-hover {
+    background-color: aquamarine;
+}
